@@ -1,0 +1,10 @@
+tenure,monthly_charges,total_charges,contract_type,internet_service,churn
+12,29.85,358.2,month-to-month,dsl,0
+2,56.95,113.9,month-to-month,fiber,1
+36,42.30,1522.8,one-year,dsl,0
+5,89.10,445.5,month-to-month,fiber,1
+12,29.85,358.2,month-to-month,dsl,0
+2,56.95,113.9,month-to-month,fiber,1
+36,42.30,1522.8,one-year,dsl,0
+5,89.10,445.5,month-to-month,fiber,1
+60,25.40,1524.0,two-year,none,0
